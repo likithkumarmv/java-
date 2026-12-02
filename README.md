@@ -24,4 +24,3 @@ LiRa is a Java 21 + Spring Boot + Thymeleaf + HTML5/CSS3 college guidance and re
 - **Student**: `student@lira.edu` / `Student@123`
 - **Admin**: `admin@lira.edu` / `Admin@123`
 - **Counsellor**: `counsellor@lira.edu` / `Counsellor@123`
-# java- 
